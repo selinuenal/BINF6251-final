@@ -58,7 +58,7 @@ The hand-crafted network was used as originally planned to test the functions ag
 The next step is to test the algorithm using real human DNA-repair protein interaction data from Reactome and BioGRID. The results will be compared with NetworkX to verify the accuracy of the implementation.
 
 Additional testing will focus on evaluating runtime and how the algorithm performs with larger networks. The results will also be organized into a summary table to better compare the effects of individual protein removals. The program will continue to be refined and tested, with improvements made as needed based on the results.
-
+ 
 ## Generative AI Disclosure
 I used Claude Opus 5.5 to assist with the following parts of this project:
 1. **Testing and validation:** I used Claude to help brainstorm test cases for my functions, including edge cases, and help write assertions to check the expected results.

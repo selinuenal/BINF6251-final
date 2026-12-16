@@ -14,7 +14,7 @@ This project will distinguish proteins with many interactions from proteins whos
 
 **Algorithm:** I will implement breadth-first search (BFS) to identify connected components, or groups of proteins connected through interaction paths. BFS uses a queue to visit neighboring nodes until all nodes reachable from a starting protein have been explored (Cormen et al., 2009, Section 22.2). Repeating this process from unvisited proteins identifies every connected component.
 
-**Justification:** BFS measures the connectivity needed to answer my research question. I will run it on the original network and again after removing each protein and its interactions. I will compare the number of connected components and the size of the largest remaining component to assess fragmentation. 
+**Justification:** BFS measures the connectivity needed to answer my research question. I will run it on the original network and again after removing each protein and its interactions. I will compare the number of connected components and the size of the largest remaining component to assess fragmentation.  
 
 ## Data Plan
 

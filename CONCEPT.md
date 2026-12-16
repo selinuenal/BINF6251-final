@@ -191,7 +191,7 @@ Several risks identified in Part 1 have been addressed through the algorithm des
 | **Runtime growth:** Repeating BFS for every protein may become computationally expensive. | Still relevant. I will measure runtime on the real dataset and consider avoiding graph copies if necessary. |
 | **Empty graphs and isolated proteins (New):** These cases could cause errors when identifying connected components. | The pseudocode handles empty graphs, and automated tests will verify that isolated proteins are handled correctly. |
 | **Validation with real data (New):** Expected results may not be known for a large PPI network. | I will compare results with NetworkX and use hand-crafted examples with known outcomes to verify correctness. |
-
+ 
 ## Generative AI Disclosure
 I used Claude Opus 5.5 to assist with the following parts of this writeup:
 1. **Formatting of all tables/charts:** I used Claude to format my written notes into cleanly markdown formatted tables to insert into my concept writeup to improve readability. 
